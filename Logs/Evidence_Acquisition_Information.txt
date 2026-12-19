@@ -1,0 +1,76 @@
+DIGITAL FORENSICS LABORATORY
+USB FORENSIC ACQUISITION
+
+1. CASE INFORMATION
+
+Lab ID: CIP-B102-LAB4
+
+Student Name: MARIAM BLESSING AJAO
+
+Registration Number: C11/26/FCDF/17166
+
+2. EVIDENCE DESCRIPTION
+
+Evidence Number: USB-001
+
+Evidence Type: USB Flash Drive
+
+USB Drive Letter: D:
+
+USB Physical Disk Number: 1
+
+USB Manufacturer/Brand: VendorCo
+
+USB Model: ProductCode
+
+USB Serial Number: 9790321130102582710
+
+USB Capacity: 62,914,560,000 Bytes
+
+Approximate Capacity: 58.59 GiB
+
+3. PREPARATION INFORMATION
+
+Date Prepared: 18 December 2026
+
+Time Prepared: 01:18 AM (WAT)
+
+Evidence Folder: CIP-B102-Lab4-Evidence
+
+Evidence File: Mariam_Ajao.txt
+
+4. ACQUISITION INFORMATION
+
+Acquisition Method: Physical Disk Imaging
+
+Acquisition Tool: FTK Imager
+
+Tool Version: To be recorded after installation
+
+Image Format: Raw (DD)
+
+Image Filename: CIPB102_Lab4_Mariam_Ajao_USB.dd
+
+Image Storage Location: Documents\CIP-B102-Lab4\Acquisition
+
+5. HASH INFORMATION
+
+Hash Algorithms: MD5 and SHA-256
+
+Source USB MD5 Hash: Pending Acquisition
+
+Source USB SHA-256 Hash: Pending Acquisition
+
+Acquired Image MD5 Hash: Pending Acquisition
+
+Acquired Image SHA-256 Hash: Pending Acquisition
+
+Integrity Verification: Pending Acquisition
+
+6. EXAMINER'S STATEMENT
+
+The USB flash drive was prepared as controlled test evidence for the CIP-B102 Lab 4 digital forensic acquisition exercise.
+
+The device will be acquired using FTK Imager in Raw (DD) format. The integrity of the acquired forensic image will be assessed by calculating and comparing the MD5 and SHA-256 hash values of the original USB and the acquired image.
+
+The original USB evidence will be preserved throughout the acquisition and examination process.
